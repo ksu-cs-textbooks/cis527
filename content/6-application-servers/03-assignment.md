@@ -133,7 +133,7 @@ _To be honest, this last part can be pretty tricky. I recommend following the in
 
 #### Resources
 
-* [Mount Windows Shares Permanently](https://wiki.ubuntu.com/MountWindowsSharesPermanently) from Ubuntu Wiki
+* [Mount Windows Shares Permanently](https://ubuntu.com/server/docs/how-to/samba/mount-cifs-shares-permanently/) from Ubuntu Wiki
 * [How Do I Access Windows Shares from Bash](https://askubuntu.com/questions/434358/how-do-i-access-windows-shares-from-bash) on Ask Ubuntu Forums
 * [pam_mount](http://manpages.ubuntu.com/manpages/bionic/man8/pam_mount.8.html) on Ubuntu Manpages
 * [pam_mount.conf](http://manpages.ubuntu.com/manpages/bionic/man5/pam_mount.conf.5.html) on Ubuntu Manpages
